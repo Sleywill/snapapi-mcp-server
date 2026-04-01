@@ -1,0 +1,45 @@
+{
+  "name": "@snapapi/mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for SnapAPI — take screenshots of any website and scrape web content from Claude, Cursor, Windsurf, or any MCP client",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "screenshot",
+    "web-scraping",
+    "snapapi",
+    "claude",
+    "cursor",
+    "windsurf"
+  ],
+  "homepage": "https://snapapi.pics",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sleywill/snapapi-mcp-server"
+  },
+  "license": "MIT",
+  "author": "SnapAPI <hello@snapapi.pics>",
+  "type": "module",
+  "bin": {
+    "snapapi-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
